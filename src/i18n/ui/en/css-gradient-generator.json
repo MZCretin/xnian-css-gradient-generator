@@ -1,0 +1,10 @@
+{
+  "reset": "Reset",
+  "error": "Check the input and try again.",
+  "color": "Color",
+  "angle": "Angle (−360° to 360°)",
+  "random": "Shuffle colors",
+  "result": "Result",
+  "copy": "Copy",
+  "copied": "Copied"
+}

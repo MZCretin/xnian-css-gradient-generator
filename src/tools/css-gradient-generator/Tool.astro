@@ -1,0 +1,27 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { uiText } from '../../i18n/catalog';
+import Workbench from '../../components/Workbench.astro';
+import en from '../../i18n/ui/en/css-gradient-generator.json';
+interface Props {
+  locale: Locale;
+}
+const text = uiText(en, 'css-gradient-generator', Astro.props.locale);
+---
+
+<Workbench
+  labels={{
+    reset: text.reset,
+    error: text.error,
+    color: text.color,
+    angle: text.angle,
+    random: text.random,
+    result: text.result,
+    copy: text.copy,
+    copied: text.copied,
+  }}
+/>
+<script>
+  import { design } from '../../lib/workbench/creative';
+  design('gradient');
+</script>
